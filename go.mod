@@ -7,7 +7,7 @@ require (
 	github.com/hashicorp/yamux v0.1.2
 	github.com/kost/dnstun v0.0.0-20230511164951-6e7f5656a900
 	github.com/kost/go-ntlmssp v0.0.0-20190601005913-a22bdd33b2a4
-	golang.org/x/crypto v0.52.0
+	golang.org/x/crypto v0.53.0
 	nhooyr.io/websocket v1.8.17
 )
 
@@ -18,11 +18,11 @@ require (
 	github.com/kost/chashell v0.0.0-20230409212000-cf0fbd106275 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/rs/xid v1.6.0 // indirect
-	golang.org/x/mod v0.35.0 // indirect
-	golang.org/x/net v0.55.0 // indirect
-	golang.org/x/sync v0.20.0 // indirect
-	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
-	golang.org/x/tools v0.44.0 // indirect
+	golang.org/x/mod v0.37.0 // indirect
+	golang.org/x/net v0.56.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
+	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
+	golang.org/x/tools v0.47.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
